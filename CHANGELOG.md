@@ -19,6 +19,7 @@ The RSS feed at [`feed.xml`](docs/feed.xml) is generated from this file.
 - **Added** Maestro to the Creative AI appendix (Video Generation) as a local creative studio with a Director workflow and built-in MCP, under a non-commercial licence.
 - **Added** Founder skill to Fast-Moving Product Lists (Multi-Agent Platforms) as a set of eleven Claude skills with board and consumer-panel sub-agents for testing a business idea.
 - **Added** OpenChatCut to the Creative AI appendix (Video Generation) as a local-first video editor whose built-in and MCP agents share one set of editing tools.
+- **Added** Obsidian Skills to the Spec-Driven Development resources as a first-party `SKILL.md` collection for Obsidian and open file formats.
 - **Added** 15 Motion Design Styles to the Creative AI appendix (Video Generation) as a code-generated film showcase published with prompts, source and a review rubric.
 - **Added** video-talkcraft to the Creative AI appendix (Video Generation) as a noncommercially licensed skill for voiceover-driven Remotion videos.
 - **Added** anything2explainer to the Creative AI appendix (Video Generation) as a noncommercially licensed skill that builds narrated explainer videos with parallel build and QC agents.
