@@ -44,7 +44,7 @@ Descriptions in this appendix prioritise delivery model, control surface, operat
 | [Devin](https://devin.ai) | Cloud-hosted software engineering agent with sandboxed execution and interactive planning. |
 | [Copilot Workspace](https://githubnext.com/projects/copilot-workspace) | GitHub issue-to-PR agent. |
 | [SWE-Agent](https://github.com/princeton-nlp/SWE-agent) | Princeton. Resolves real GitHub issues autonomously. |
-| [OpenHands](https://github.com/All-Hands-AI/OpenHands) | OSS autonomous software engineer (ex-OpenDevin). |
+| [OpenHands](https://github.com/OpenHands/OpenHands) | MIT-licensed, self-hosted control centre for coding agents and automations (formerly OpenDevin). Runs the OpenHands agent, Claude Code, Codex and other Agent Client Protocol agents on local, Docker, VM or cloud backends. Last reviewed: December 2026. |
 | [Grok Build (xAI)](https://x.ai) | 8 parallel agents for code gen. |
 | [Kiro](https://kiro.dev) | Spec-driven development. DevOps automation. |
 
